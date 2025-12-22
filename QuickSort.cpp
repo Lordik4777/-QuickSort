@@ -75,8 +75,9 @@ int main()
         }
     }
     
-    cout << "любуйся, а потом жмай Enter, И ИДИ НАХЕР ОТСЮДА!!!" << endl;
+    cout << "любуйся, а потом жмай Enter!!!" << endl;
     cin.get();
 
     return 0;
+
 }
